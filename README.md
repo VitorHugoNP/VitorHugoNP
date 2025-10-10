@@ -33,7 +33,7 @@ Aqui estão alguns dos repositórios que considero mais relevantes no meu perfil
 ## 📫 Como entrar em contato
 
 - Email: vitorhugopirola@gmail.com  
-- LinkedIn: [Seu Perfil](https://www.linkedin.com/in/vitor-pirola)  
+- LinkedIn: [Vitor Pirola](https://www.linkedin.com/in/vitor-pirola)  
 - Twitter / Instagram / outras redes: @hugo_28  
 
 ## 🚀 Próximos passos / metas
