@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Vitor Hugo (VitorHugoNP)
 
 <!-- Você pode colocar uma imagem sua ou GIF animado aqui -->
-[banner](https://raw.githubusercontent.com/mhardik003/mhardik003/main/gifs/mario.gif)
+![banner](https://raw.githubusercontent.com/mhardik003/mhardik003/main/gifs/mario.gif)
 
 ## Sobre mim
 
