@@ -22,7 +22,6 @@ Aqui estão algumas das tecnologias com que trabalho ou quero aprender:
 | Angular / TypeScript     | Intermediário / front-end |
 | HTML, CSS, JavaScript    | Essencial para web |
 | Git / GitHub              | Controle de versão e colaboração |
-| (Outras tecnologias que você domina) | … |
 
 ## 📁 Projetos em destaque
 
