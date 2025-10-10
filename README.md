@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Vitor Hugo (VitorHugoNP)
 
 <!-- Você pode colocar uma imagem sua ou GIF animado aqui -->
-<!-- ![banner](link-para-imagem) -->
+[banner](https://github.com/mhardik003/mhardik003)
 
 ## Sobre mim
 
@@ -9,7 +9,7 @@
 - 🌱 Estudando e evoluindo sempre como desenvolvedor  
 - 🎯 Objetivo: criar soluções úteis e aprender com cada projeto  
 - 📍 Localização: Santa Fé do Sul, SP, Brasil  
-- 🎓 Estudante / autodidata (ou mencione sua formação ou local de estudo)
+- 🎓 Estudante / Fatec de Jales (Sistema para internet 2/6)
 
 ## 🛠️ Tecnologias e habilidades
 
@@ -17,7 +17,7 @@ Aqui estão algumas das tecnologias com que trabalho ou quero aprender:
 
 | Linguagens / Ferramentas | Nível / Uso |
 |--------------------------|-------------|
-| C#                       | Médio / uso em backend |
+| C# / entityFrameWork     | Médio / uso em backend |
 | Java / Spring Boot       | Básico / explorando |
 | Angular / TypeScript     | Intermediário / front-end |
 | HTML, CSS, JavaScript    | Essencial para web |
@@ -38,10 +38,9 @@ Aqui estão alguns dos repositórios que considero mais relevantes no meu perfil
 
 ## 📫 Como entrar em contato
 
-- Email: _seu-email@dominio.com_  
-- LinkedIn: [Seu Perfil](https://www.linkedin.com/in/seu-perfil)  
-- Twitter / Instagram / outras redes: @seunome  
-- Fique à vontade para abrir issue ou PR em meus projetos!
+- Email: vitorhugopirola@gmail.com  
+- LinkedIn: [Seu Perfil](https://www.linkedin.com/in/vitor-pirola)  
+- Twitter / Instagram / outras redes: @hugo_28  
 
 ## 🚀 Próximos passos / metas
 
@@ -54,5 +53,4 @@ Aqui estão alguns dos repositórios que considero mais relevantes no meu perfil
 
 **“Aprender nunca é demais, codar é transformar ideias em realidade.”**
 
-Se você chegou até aqui, obrigado pela visita 👏  
-Vamos codar juntos? Sempre aberto para trocar ideias e colaborar!  
+Se você chegou até aqui, obrigado pela visita 👏   
