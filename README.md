@@ -28,12 +28,7 @@ Aqui estão algumas das tecnologias com que trabalho ou quero aprender:
 Aqui estão alguns dos repositórios que considero mais relevantes no meu perfil:
 
 - **pdtcc-doc-academy** — backend/TCC em C#  
-- **LiteERP_Angular** — front-end simples para ERP em Angular  
-- **LiteERP_Spring** — backend em Spring Boot  
-- **Mamma-Spring** / **MammaERP-Angular** — conjunto frontend/backend de exemplo  
 - **QTS_Spring**, **QTSManager** — projetos pessoais de backend/frontend  
-
-(*Você pode escolher destacar 3 a 5 projetos: inclua descrição curta, tech usada e link*)
 
 ## 📫 Como entrar em contato
 
@@ -46,7 +41,6 @@ Aqui estão alguns dos repositórios que considero mais relevantes no meu perfil
 - Construir mais projetos completos (full-stack)  
 - Aprender mais sobre testes automatizados, DevOps e boas práticas  
 - Colaborar com projetos open source  
-- (Outros objetivos pessoais que você tenha)
 
 ---
 
