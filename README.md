@@ -9,7 +9,7 @@
 - 🌱 Estudando e evoluindo sempre como desenvolvedor  
 - 🎯 Objetivo: criar soluções úteis e aprender com cada projeto  
 - 📍 Localização: Santa Fé do Sul, SP, Brasil  
-- 🎓 Estudante / Fatec de Jales (Sistema para internet 3/6)
+- 🎓 Estudante / Fatec de Jales (Sistema para internet 4/6)
 
 ## 🛠️ Tecnologias e habilidades
 
